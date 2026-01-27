@@ -1,3 +1,4 @@
+# Backend Implementation
 ### Table: User
 * id (PK)
 * username
@@ -30,8 +31,8 @@ UserDTO
 delete post button only display for author
 
 
-Frontend
-Welcome Page
+# Frontend Implementation
+### Welcome Page
 * Login Form
 * Registration Form
 
