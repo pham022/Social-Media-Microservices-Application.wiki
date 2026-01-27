@@ -8,7 +8,7 @@ Table: User
 UserDTO
 * id
 * username
-* follower: id
+* follower: list of User id
 
 ### Table: Post
 * id (PK)
