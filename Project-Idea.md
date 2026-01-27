@@ -1,5 +1,5 @@
 # Backend Implementation
-### Table: User
+Table: User
 * id (PK)
 * username
 * password
@@ -27,12 +27,11 @@ UserDTO
 * post_id (FK)
 * reaction_type (LIKE/ DISLIKE)
 
-## Notes:
-delete post button only display for author
-
-
 # Frontend Implementation
 ### Welcome Page
 * Login Form
 * Registration Form
+
+## Notes:
+delete post button only display for author
 
