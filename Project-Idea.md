@@ -1,31 +1,41 @@
 # Backend Implementation
-Table: User
+### Auth - Kim
+Role/Permission Checks
+
+### Table: User - Jesse
 * id (PK)
 * username
 * password
-* follow
+* joined_date
+* bio
+* profile_img
 
 UserDTO
 * id
 * username
-* follower: list of User id
+* follower: list of follower_id
 
-### Table: Post
+### Table: Post (Parth)
 * id (PK)
 * content
 * created_by (FK)
 
-### Table: Comment
+### Table: Comment - Jacob
 * id (PK)
 * user_id (FK)
 * post_id (FK)
 * content
 
-### Table: Reaction (cannot have 2 rows with the same user_id & post_id)
+### Table: Reaction - Jacob (cannot have 2 rows with the same user_id & post_id)
 * id (PK)
 * user_id (FK)
 * post_id (FK)
 * reaction_type (LIKE/ DISLIKE)
+
+### Table: Follow - Zohair
+* id (PK)
+* follower_id (FK)
+* following_id (FK)
 
 # Frontend Implementation
 ### Welcome Page
