@@ -8,8 +8,7 @@ Role/Permission Checks
 * password
 * joined_date
 * bio
-* profile_img
-
+* avatar_url
 UserDTO
 * id
 * username
